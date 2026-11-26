@@ -1,0 +1,17 @@
+{"at":0,"kind":"start","record":{"actor":"rig","epoch":1}}
+{"at":1,"kind":"ready","record":{"actor":"rig","epoch":1,"checkpoint":"zero"}}
+{"at":2,"kind":"send","record":{"actor":"rig","seq":1,"body":"query external"}}
+{"at":3,"kind":"claim","record":{"actor":"rig","epoch":1,"seq":1}}
+{"at":4,"kind":"suspend","record":{"actor":"rig","epoch":1,"seq":1,"wait":"x","checkpoint":"cp"}}
+{"at":5,"kind":"send","record":{"actor":"rig","seq":2,"body":"update label"}}
+{"at":6,"kind":"timer","record":{"actor":"rig","id":"timer","due":9,"body":"remind"}}
+{"at":7,"kind":"passivate","record":{"actor":"rig","epoch":1,"checkpoint":"cp"}}
+{"at":8,"kind":"start","record":{"actor":"rig","epoch":2}}
+{"at":9,"kind":"tick","record":{}}
+{"at":10,"kind":"restart","record":{}}
+{"at":11,"kind":"ready","record":{"actor":"rig","epoch":2,"checkpoint":"cp"}}
+{"at":12,"kind":"reply","record":{"actor":"rig","wait":"x","value":"done"}}
+{"at":13,"kind":"commit","record":{"actor":"rig","epoch":1,"seq":1,"checkpoint":"late","state":"wrong"}}
+{"at":14,"kind":"commit","record":{"actor":"rig","epoch":2,"seq":1,"checkpoint":"ok","state":"done"}}
+{"at":15,"kind":"claim","record":{"actor":"rig","epoch":2,"seq":2}}
+{"at":16,"kind":"inspect","record":{"actor":"rig"}}

@@ -1,0 +1,15 @@
+[
+  "cancel",
+  "claim",
+  "commit",
+  "inspect",
+  "passivate",
+  "ready",
+  "reply",
+  "restart",
+  "send",
+  "start",
+  "suspend",
+  "tick",
+  "timer"
+]

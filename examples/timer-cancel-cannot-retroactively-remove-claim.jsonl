@@ -1,0 +1,10 @@
+{"at":0,"kind":"start","record":{"actor":"rig","epoch":1}}
+{"at":1,"kind":"ready","record":{"actor":"rig","epoch":1,"checkpoint":"zero"}}
+{"at":2,"kind":"timer","record":{"actor":"rig","id":"t","due":4,"body":"refresh"}}
+{"at":4,"kind":"tick","record":{}}
+{"at":4,"kind":"claim","record":{"actor":"rig","epoch":1,"seq":1}}
+{"at":5,"kind":"cancel","record":{"actor":"rig","id":"t"}}
+{"at":6,"kind":"restart","record":{}}
+{"at":7,"kind":"tick","record":{}}
+{"at":8,"kind":"commit","record":{"actor":"rig","epoch":1,"seq":1,"checkpoint":"one","state":"refreshed"}}
+{"at":9,"kind":"inspect","record":{"actor":"rig"}}
